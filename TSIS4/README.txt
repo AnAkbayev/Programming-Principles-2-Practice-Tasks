@@ -1,0 +1,1 @@
+Optional image and sound assets. Current graphics are drawn using Pygame primitives.\n

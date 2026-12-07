@@ -1,0 +1,1 @@
+pygame>=2.5.0\npsycopg2-binary>=2.9.9\n
